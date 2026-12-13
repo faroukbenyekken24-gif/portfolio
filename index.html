@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title data-i18n="meta.title">Farouk Ben Yekken — Computer Science Student, Biskra</title>
+<meta name="description" data-i18n-attr="content:meta.desc" content="Personal website of Farouk Ben Yekken, third-year Computer Science student at Biskra University: about, toolkit, projects, journey, blog, trips and contact.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111111">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="author" content="Farouk Ben Yekken">
+<meta property="og:site_name" content="Farouk.dev">
+<meta property="og:title" data-i18n-attr="content:meta.ogtitle" content="Farouk Ben Yekken — Computer Science Student">
+<meta property="og:description" data-i18n-attr="content:meta.ogdesc" content="Personal website: toolkit, projects, journey, blog, trips and contact.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/farouk-hero.jpg">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="985">
+<meta property="og:image:alt" content="Portrait of Farouk Ben Yekken">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>
+/* Apply saved theme + language before first paint (no flash) */
+(function(){var d=document.documentElement,t,l;try{t=localStorage.getItem('t2');l=localStorage.getItem('lang')}catch(e){}
+if(t!=='light'&&t!=='dark')t='light';
+var q=/[?&]lang=(en|fr|ar)\b/.exec(location.search);if(q)l=q[1];
+if(l!=='fr'&&l!=='ar')l='en';
+d.setAttribute('data-theme',t);d.lang=l;d.dir=l==='ar'?'rtl':'ltr'}());
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Farouk Ben Yekken","jobTitle":"Computer Science student","affiliation":{"@type":"CollegeOrUniversity","name":"Mohamed Khider University of Biskra"},"email":"mailto:faroukbenyekken24@gmail.com","sameAs":["https://github.com/faroukbenyekken24-gif","https://www.linkedin.com/in/farouk-benyekken-200900298/","https://www.instagram.com/faroukbenyekken/","https://www.facebook.com/farouk.be.90260/"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+<!-- ===== Icon sprite (inline so it also works from file://) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="flogo" viewBox="0 0 64 64"><rect x="1" y="1" width="62" height="62" rx="16" fill="#000"/><rect x=".75" y=".75" width="62.5" height="62.5" rx="16.25" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1.5"/><path d="M18 18L46 18L40.4 23.6L22.79 23.6L22.79 29.2L34.8 29.2L29.2 34.8L22.79 34.8L22.79 41.21L18 46Z" fill="#fff"/></symbol>
+<!-- brand icons (filled) -->
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8V6.5c0-.8.2-1.2 1.3-1.2H17V2h-2.6C11.4 2 10 3.6 10 6v2H8v3.3h2V22h4v-10.7h2.7L17 8z"/></symbol>
+<symbol id="i-gh" viewBox="0 0 24 24"><path d="M12 .3a12 12 0 00-3.800 23.400c.6.1.8-.3.8-.6v-2c-3.300.7-4-1.600-4-1.600-.6-1.400-1.400-1.800-1.400-1.800-1-.7.100-.7.100-.7 1.200.1 1.800 1.200 1.800 1.200 1 1.800 2.800 1.300 3.500 1 .1-.8.4-1.300.7-1.600-2.700-.3-5.500-1.300-5.500-5.900 0-1.300.5-2.400 1.200-3.200-.1-.3-.5-1.500.1-3.200 0 0 1-.3 3.300 1.200a11.500 11.500 0 016 0c2.300-1.500 3.300-1.200 3.300-1.200.7 1.700.2 2.900.1 3.200.8.800 1.200 1.900 1.200 3.200 0 4.600-2.800 5.600-5.500 5.900.4.400.8 1.100.8 2.200v3.300c0 .3.2.7.8.6A12 12 0 0012 .3"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7.5 3h9A4.500 4.500 0 0121 7.500v9a4.500 4.500 0 01-4.500 4.500h-9A4.500 4.500 0 013 16.500v-9A4.500 4.500 0 017.500 3zM12 8a4 4 0 100 8 4 4 0 000-8zM17.300 6.700h.01"/></symbol>
+<symbol id="i-in" viewBox="0 0 24 24"><path d="M4 9h3.500v11H4zM5.800 3.500a2 2 0 110 4 2 2 0 010-4zM10 9h3.300v1.500c.5-.9 1.700-1.800 3.400-1.800 3.500 0 4.300 2.300 4.300 5.300V20h-3.500v-5.200c0-1.300 0-2.900-1.800-2.900s-2 1.400-2 2.800V20H10z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zm9 7L4.500 7v1.600L12 13.600l7.500-5V7z"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<!-- UI + topic icons (stroked, use class="i") -->
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 119.500 4a7 7 0 0010.500 10.500z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.500h.01"/></symbol>
+<symbol id="i-term" viewBox="0 0 24 24"><rect x="3" y="4.500" width="18" height="15" rx="2.500"/><path d="M7 10l3 2.500L7 15M12.500 15H17"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6V3zM14 3v5h5M9 13h6M9 17h6"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="i-hash" viewBox="0 0 24 24"><path d="M9 4L7 20M17 4l-2 16M4.500 9h16M3.500 15h16"/></symbol>
+<symbol id="i-braces" viewBox="0 0 24 24"><path d="M9 4C6.500 4 7.500 9 5 12c2.500 3 1.500 8 4 8M15 4c2.500 0 1.500 5 4 8-2.500 3-1.500 8-4 8"/></symbol>
+<symbol id="i-react" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.8" fill="currentColor"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></symbol>
+<symbol id="i-java" viewBox="0 0 24 24"><path d="M5 9.5h11v4.5a5 5 0 01-5 5h-1a5 5 0 01-5-5V9.5z" fill="currentColor" fill-opacity=".16"/><path d="M5 9.5h11v4.5a5 5 0 01-5 5h-1a5 5 0 01-5-5V9.5zM16 10.5h1.5a2.5 2.5 0 010 5H16M8.5 3c0 1.5 1.5 1.5 1.5 3M12.5 3c0 1.5 1.5 1.5 1.5 3M6 21.5h9"/></symbol>
+<symbol id="i-c" viewBox="0 0 24 24"><path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5L12 2.5z" fill="currentColor" fill-opacity=".14"/><path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5L12 2.5z"/><path d="M14.8 9.8a3.6 3.6 0 100 4.4"/></symbol>
+<symbol id="i-py" viewBox="0 0 24 24"><path d="M8.500 4.500h4a3 3 0 013 3V11h-6a3 3 0 00-3 3v1.500M15.500 19.500h-4a3 3 0 01-3-3V13h6a3 3 0 003-3V8.500M10.500 7h.01M13.500 17h.01"/></symbol>
+<symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3" fill="currentColor" fill-opacity=".2"/><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+<symbol id="i-table" viewBox="0 0 24 24"><path d="M3 6a2 2 0 012-2h14a2 2 0 012 2v3.5H3V6z" fill="currentColor" fill-opacity=".2" stroke="none"/><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.5h18M3 14.5h18M9.5 9.5V20"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+<symbol id="i-flow" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1.5" fill="currentColor" fill-opacity=".22"/><rect x="3" y="16" width="6" height="5" rx="1.5" fill="currentColor" fill-opacity=".1"/><rect x="15" y="16" width="6" height="5" rx="1.5" fill="currentColor" fill-opacity=".1"/><path d="M12 8v4M6 16v-4h12v4"/></symbol>
+<symbol id="i-net" viewBox="0 0 24 24"><circle cx="12" cy="5.500" r="2.500"/><circle cx="5.500" cy="18" r="2.500"/><circle cx="18.500" cy="18" r="2.500"/><path d="M12 8v4M12 12l-5 4.200M12 12l5 4.200"/></symbol>
+<symbol id="i-cog" viewBox="0 0 24 24"><g transform="translate(12 12) scale(.86) translate(-12 -12)"><circle cx="12" cy="12" r="3" fill="currentColor" fill-opacity=".2"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/><circle cx="12" cy="12" r="3"/></g></symbol>
+<symbol id="i-pal" viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18c1.500 0 2-1 1.500-2-.6-1.200.2-2.500 1.600-2.500H17a4 4 0 004-4c0-5-4-9.500-9-9.500z"/><path d="M7.500 11h.01M10 7.500h.01M15 8h.01"/></symbol>
+<symbol id="i-layout" viewBox="0 0 24 24"><path d="M3 6a2 2 0 012-2h14a2 2 0 012 2v3H3V6z" fill="currentColor" fill-opacity=".2" stroke="none"/><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.500 9L12 4.500 21.500 9 12 13.500 2.500 9z"/><path d="M6.500 11.500V16c0 1.500 2.500 3 5.500 3s5.500-1.500 5.500-3v-4.500"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.400-7-10a4 4 0 017-2.600A4 4 0 0119 10c0 5.600-7 10-7 10z"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z" fill="currentColor" fill-opacity=".2"/><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5v-15z" fill="currentColor" fill-opacity=".16" stroke="none"/><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5v-15zM4 20.5A2.5 2.5 0 006.5 18H20v3H6.5"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></symbol>
+<symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.500"/><path d="M21 16l-5-5-8 8"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+</svg>
+
+<!-- ===== Header ===== -->
+<header id="top"><div class="wrap">
+ <a href="#home" class="logo" aria-label="Farouk.dev" data-i18n-attr="aria-label:ui.home"><svg width="40" height="40" aria-hidden="true"><use href="#flogo"/></svg><span><b>FAROUK</b><i>.DEV</i></span></a>
+ <nav id="mainnav" aria-label="Main navigation" data-i18n-attr="aria-label:ui.mainnav">
+  <a href="#home" data-i18n="nav.home">Home</a><a href="#about" data-i18n="nav.about">About</a><a href="#toolkit" data-i18n="nav.toolkit">Toolkit</a><a href="#projects" data-i18n="nav.projects">Projects</a><a href="#journey" data-i18n="nav.journey">Journey</a><a href="blog.html" data-i18n="nav.blog">Blog</a><a href="#trips" data-i18n="nav.trips">Trips</a><a href="cv.html" data-i18n="nav.cv">CV</a><a href="#contact" data-i18n="nav.contact">Contact</a>
+ </nav>
+ <div class="head-soc"><a href="https://www.facebook.com/farouk.be.90260/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg aria-hidden="true"><use href="#i-fb"/></svg></a><a href="https://github.com/faroukbenyekken24-gif" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#i-gh"/></svg></a><a href="https://www.linkedin.com/in/farouk-benyekken-200900298/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#i-in"/></svg></a><a href="https://wa.me/213542287236?text=Hello%20Farouk%2C%20I%20visited%20your%20website%20and%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a></div>
+ <div class="tools">
+  <button class="kbd-btn" id="palette-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" aria-label="Open command palette" data-i18n-attr="aria-label:ui.palette"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg><span class="kbd-lbl" data-i18n="ui.search">Search</span><kbd id="kbd-hint">Ctrl K</kbd></button>
+  <div class="sel"><select id="lang" aria-label="Language" data-i18n-attr="aria-label:ui.language"><option value="en" lang="en">English</option><option value="fr" lang="fr">Français</option><option value="ar" lang="ar">العربية</option></select><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></div>
+  <button class="ib" id="theme" type="button" aria-label="Switch light or dark theme" data-i18n-attr="aria-label:ui.theme"><svg class="i ico-sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="i ico-moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+  <a class="btn main cta" href="#contact" data-i18n="ui.talk">Let’s talk</a>
+  <button class="ib menu" id="menu" type="button" aria-label="Open menu" data-i18n-attr="aria-label:ui.menu" aria-controls="mainnav" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg></button>
+ </div>
+</div></header>
+
+<main id="main" tabindex="-1">
+
+<!-- ===== Hero (القسم الرئيسي) ===== -->
+<section class="hero" id="home" aria-labelledby="hero-title"><div class="wrap">
+ <div class="hero-copy">
+  <p class="status"><i aria-hidden="true"></i><span data-i18n="hero.status">Computer Science · Biskra University</span></p>
+  <h1 id="hero-title"><span data-i18n="hero.h1a">hello.</span> <span class="sub" data-i18n="hero.h1b">I’m a Computer Science student based in Biskra, Algeria.</span></h1>
+  <p class="intro" data-i18n="hero.intro">Hi, I’m Farouk Ben Yekken, a third-year license student in Computer Science at Biskra University. This is my personal website, where I share my CV, my university projects, short notes about what I learn, and photos from my recent trips.</p>
+  <div class="row"><a class="btn main" href="#projects"><span data-i18n="hero.cta1">View my projects</span><svg class="i dir" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn" href="#contact" data-i18n="hero.cta2">Contact me</a><a class="btn ghost" href="cv.html"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg><span data-i18n="hero.cta3">Open my CV</span></a></div>
+  <div class="soc-row" role="group" aria-label="My social profiles" data-i18n-attr="aria-label:hero.social"><span data-i18n="hero.find">Find me on</span>
+   <a style="--c:#1877f2" href="https://www.facebook.com/farouk.be.90260/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg aria-hidden="true"><use href="#i-fb"/></svg></a>
+   <a style="--c:#6e40c9" href="https://github.com/faroukbenyekken24-gif" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#i-gh"/></svg></a>
+   <a style="--c:#0a66c2" href="https://www.linkedin.com/in/farouk-benyekken-200900298/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#i-in"/></svg></a><a style="--c:#c13584" href="https://www.instagram.com/faroukbenyekken/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a>
+   <a style="--c:#25d366" href="https://wa.me/213542287236?text=Hello%20Farouk%2C%20I%20visited%20your%20website%20and%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+   <a style="--c:#555555" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=faroukbenyekken24@gmail.com&amp;su=Contact%20from%20your%20website" target="_blank" rel="noopener" aria-label="Email" title="Email"><svg aria-hidden="true"><use href="#i-mail"/></svg></a>
+  </div>
+ </div>
+ <div class="side"><svg class="strokes" viewBox="0 0 300 180" aria-hidden="true" fill="none" stroke-linecap="round"><filter id="brush" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence baseFrequency=".02 .25" numOctaves="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="22"/></filter><g filter="url(#brush)"><path d="M70 160L40 40M92 150L66 20M112 146L96 58" stroke="#f2c14e" stroke-width="17"/><path d="M130 160L150 50M156 158L172 36M180 162L192 72" stroke="#8fc1bd" stroke-width="17"/><path d="M14 150Q110 112 220 128M26 172Q120 138 235 150" stroke="#efb2a6" stroke-width="19"/></g></svg>
+  <img class="portrait" src="images/hero-cutout.webp" width="862" height="1020" fetchpriority="high" decoding="async" alt="Portrait of Farouk Ben Yekken" data-i18n-attr="alt:hero.alt">
+ </div>
+ </div>
+ <div class="wrap hero-extra">
+ <div class="glass"><b data-i18n="hero.sem">This semester</b><span data-i18n="hero.semtxt">Working on course projects in web development, databases and human-computer interaction.</span><div class="chips"><span>HTML/CSS</span><span>JavaScript</span><span>SQL</span></div></div>
+  <p class="hint"><span data-i18n="hero.hint">Press</span> <span dir="ltr"><kbd class="kbd-mod">Ctrl</kbd><kbd>K</kbd></span> <span data-i18n="hero.hint2">to jump anywhere, or</span> <button type="button" class="link" data-open="terminal" data-i18n="hero.term">open the terminal</button>.</p>
+ </div></section>
+
+<!-- ===== About (من أنا) ===== -->
+<section id="about" aria-labelledby="about-h"><div class="wrap">
+ <div class="head"><h2 id="about-h" data-i18n="about.h">About me</h2><p class="lead" data-i18n="about.lead">A student who likes understanding how things work, and then building them.</p></div>
+ <div class="about">
+  <div class="about-txt">
+   <p data-i18n="about.p1">I am a third-year student in the Computer Science department at Biskra University. Through the license program I study algorithms, databases, networks, compilation and human-computer interaction, and I use web development to apply these courses in real, working projects.</p>
+   <p data-i18n="about.p2">Outside class I practise what I study, follow tutorials to learn new tools, and travel when I can. My goal is to finish my license with a solid foundation and continue towards software development.</p>
+   <dl class="stats"><div class="stat"><dt>L3</dt><dd data-i18n="about.s1">Third year, license</dd></div><div class="stat"><dt>3</dt><dd data-i18n="about.s2">Languages spoken</dd></div><div class="stat"><dt>7</dt><dd data-i18n="about.s3">Projects shown below</dd></div></dl>
+  </div>
+ </div>
+</div></section>
+
+<!-- ===== Developer toolkit ===== -->
+<section id="toolkit" aria-labelledby="toolkit-h"><div class="wrap">
+ <div class="head"><h2 id="toolkit-h" data-i18n="tk.h">Developer toolkit</h2><p class="lead" data-i18n="tk.lead">What I use and have studied in university coursework.</p></div>
+
+ <div class="tk-group">
+  <div class="tk-head"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></span><h3 data-i18n="tk.g1">Programming languages</h3></div>
+  <ul class="tk-list">
+   <li class="tk"><svg class="i" aria-hidden="true"><use href="#i-java"/></svg><div><b>Java</b><small data-i18n="tk.ev.course">University courses</small></div></li>
+   <li class="tk"><svg class="i" aria-hidden="true"><use href="#i-c"/></svg><div><b>C</b><small data-i18n="tk.ev.course">University courses</small></div></li>
+   <li class="tk"><svg class="i" aria-hidden="true"><use href="#i-py"/></svg><div><b>Python</b><small data-i18n="tk.ev.cv">Listed on my CV</small></div></li>
+  </ul>
+ </div>
+ <div class="tk-group">
+  <div class="tk-head"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-layout"/></svg></span><h3 data-i18n="tk.g2">Frontend</h3></div>
+  <ul class="tk-list">
+   <li class="tk"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg><div><b>HTML</b><small data-i18n="tk.ev.html">Personal website, Scientific Calculator</small></div><span class="lvl" data-i18n="lvl.good">Good</span></li>
+   <li class="tk"><svg class="i" aria-hidden="true"><use href="#i-hash"/></svg><div><b>CSS</b><small data-i18n="tk.ev.css">Responsive layouts, dark and light themes</small></div><span class="lvl" data-i18n="lvl.good">Good</span></li>
+   <li class="tk"><svg class="i" aria-hidden="true"><use href="#i-braces"/></svg><div><b>JavaScript</b><small data-i18n="tk.ev.js">DOM events in the calculator and this website</small></div><span class="lvl" data-i18n="lvl.good">Good</span></li>
+  </ul>
+ </div>
+ <div class="tk-group">
+  <div class="tk-head"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-db"/></svg></span><h3 data-i18n="tk.g3">Databases</h3></div>
+  <ul class="tk-list">
+   <li class="tk"><svg class="i" aria-hidden="true"><use href="#i-db"/></svg><div><b>SQL</b><small data-i18n="tk.ev.sql">Databases course, queries</small></div></li>
+   <li class="tk"><svg class="i" aria-hidden="true"><use href="#i-table"/></svg><div><b data-i18n="tk.rel">Relational modelling</b><small data-i18n="tk.ev.course">University courses</small></div></li>
+  </ul>
+ </div>
+ <div class="tk-group">
+  <div class="tk-head"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-cog"/></svg></span><h3 data-i18n="tk.g4">Development tools</h3></div>
+  <ul class="tk-list">
+   <li class="tk"><svg class="i" style="fill:currentColor;stroke:none" aria-hidden="true"><use href="#i-gh"/></svg><div><b>GitHub</b><small data-i18n="tk.ev.gh">My public profile</small></div></li>
+   <li class="tk"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg><div><b>Lex</b><small data-i18n="tk.ev.lex">Compiler coursework</small></div></li>
+   <li class="tk"><svg class="i" aria-hidden="true"><use href="#i-term"/></svg><div><b>Linux / Unix</b><small data-i18n="tk.ev.linux">Operating Systems coursework</small></div></li>
+   <li class="tk"><svg class="i" aria-hidden="true"><use href="#i-flow"/></svg><div><b>UML</b><small data-i18n="tk.ev.uml">Software Engineering coursework</small></div></li>
+  </ul>
+ </div>
+ <div class="tk-group">
+  <div class="tk-head"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></span><h3 data-i18n="tk.g6">Currently learning</h3></div>
+  <ul class="tk-list">
+   <li class="tk"><svg class="i" aria-hidden="true"><use href="#i-react"/></svg><div><b>React</b><small data-i18n="tk.ev.react">Currently learning</small></div><span class="lvl learning" data-i18n="lvl.learn">Learning</span></li>
+  </ul>
+ </div>
+</div></section>
+
+<!-- ===== Projects ===== -->
+<section id="projects" aria-labelledby="projects-h"><div class="wrap">
+ <div class="head"><h2 id="projects-h" data-i18n="proj.h">Projects</h2><p class="lead" data-i18n="proj.lead">University practical work.</p></div>
+ <div class="proj-grid">
+  <article class="proj">
+   <div class="proj-cover" aria-hidden="true"><svg viewBox="0 0 320 180"><defs><pattern id="keys" width="26" height="21" patternUnits="userSpaceOnUse"><rect width="22" height="16" rx="4" class="c-key"/></pattern></defs><rect x="96" y="14" width="128" height="152" rx="14" class="c-body"/><rect x="108" y="26" width="104" height="28" rx="6" class="c-screen"/><rect x="170" y="34" width="34" height="5" rx="2.500" class="c-dot a"/><rect x="108" y="64" width="104" height="84" fill="url(#keys)"/><rect x="186" y="127" width="22" height="16" rx="4" class="c-dot"/></svg></div>
+   <div class="proj-body">
+    <div class="ph-top"><span class="cat" data-i18n="proj.cat.web">Web app</span><span class="tag course" data-i18n="proj.course">Coursework</span></div>
+    <h3><a class="proj-link" href="#project-calculator" data-project="calculator" data-i18n="proj.c.t">Scientific Calculator</a></h3>
+    <p data-i18n="proj.c.p">A scientific calculator that runs in the browser, built from scratch to practise DOM events, functions and clean interface design.</p>
+    <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+   </div>
+  </article>
+  <article class="proj">
+   <div class="proj-cover" aria-hidden="true"><svg viewBox="0 0 320 180"><rect x="40" y="18" width="240" height="144" rx="12" class="c-body"/><path d="M40 44h240" class="c-line"/><circle cx="58" cy="31" r="4" class="c-dot a"/><circle cx="72" cy="31" r="4" class="c-dot b"/><circle cx="86" cy="31" r="4" class="c-dot c"/><rect x="58" y="60" width="104" height="10" rx="5" class="c-s1f"/><rect x="58" y="78" width="78" height="10" rx="5" class="c-s2f"/><rect x="58" y="100" width="48" height="16" rx="8" class="c-dot"/><rect x="190" y="58" width="72" height="84" rx="10" class="c-screen"/><rect x="58" y="128" width="40" height="22" rx="6" class="c-screen"/><rect x="106" y="128" width="40" height="22" rx="6" class="c-screen"/></svg></div>
+   <div class="proj-body">
+    <div class="ph-top"><span class="cat" data-i18n="proj.cat.site">Website</span><span class="tag course" data-i18n="proj.course">Coursework</span></div>
+    <h3><a class="proj-link" href="#project-website" data-project="website" data-i18n="proj.w.t">Personal Website</a></h3>
+    <p data-i18n="proj.w.p">This website: responsive, with dark and light themes, a separate CV page, a trip gallery and a working contact form.</p>
+    <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+   </div>
+  </article>
+ </div>
+ <div class="proj-grid">
+  <article class="proj">
+   <div class="proj-cover" aria-hidden="true"><svg viewBox="0 0 320 180"><rect x="60" y="22" width="200" height="136" rx="14" class="c-body"/><path d="M86 118c22-50 44-50 62-12s40 36 68-34" class="c-s1"/><path d="M92 72c30 14 52-6 78-24" class="c-s2"/><circle cx="226" cy="50" r="7" class="c-dot"/><circle cx="92" cy="142" r="5" class="c-dot a"/><circle cx="110" cy="142" r="5" class="c-dot b"/><circle cx="128" cy="142" r="5" class="c-dot c"/></svg></div>
+   <div class="proj-body">
+    <div class="ph-top"><span class="cat" data-i18n="proj.cat.hci">Human-computer interaction</span><span class="tag course" data-i18n="proj.course">Coursework</span></div>
+    <h3><a class="proj-link" href="#project-magic-board" data-project="magic-board" data-i18n="proj.m.t">Magic Board</a></h3>
+    <p data-i18n="proj.m.p">A drawing board interface designed for the human-computer interaction practical work (TP 2), focused on a clear and easy-to-use interface.</p>
+    <div class="chips"><span>HCI</span><span>TP 2</span></div>
+   </div>
+  </article>
+  <article class="proj">
+   <div class="proj-cover" aria-hidden="true"><svg viewBox="0 0 320 180"><circle cx="80" cy="90" r="24" class="c-body"/><circle cx="160" cy="90" r="24" class="c-body"/><circle cx="240" cy="90" r="24" class="c-body"/><circle cx="240" cy="90" r="17" class="c-body"/><path d="M104 90h32M184 90h32M68 69c0-30 28-30 24 0" class="c-s1"/></svg></div>
+   <div class="proj-body">
+    <div class="ph-top"><span class="cat" data-i18n="proj.cat.comp">Compiler Construction</span><span class="tag course" data-i18n="proj.course">Coursework</span></div>
+    <h3><a class="proj-link" href="#project-nfa" data-project="nfa" data-i18n="proj.nfa.t">NFA to DFA Conversion</a></h3>
+    <p data-i18n="proj.nfa.p">Practical work on building an equivalent DFA from an NFA with the subset construction algorithm.</p>
+    <div class="chips"><span>C</span><span>Automata theory</span></div>
+   </div>
+  </article>
+  <article class="proj">
+   <div class="proj-cover" aria-hidden="true"><svg viewBox="0 0 320 180"><rect x="60" y="30" width="200" height="120" rx="12" class="c-body"/><rect x="80" y="54" width="44" height="14" rx="7" class="c-s1f"/><rect x="134" y="54" width="90" height="14" rx="7" class="c-s2f"/><rect x="80" y="82" width="100" height="14" rx="7" class="c-s2f"/><rect x="190" y="82" width="40" height="14" rx="7" class="c-s1f"/><rect x="80" y="110" width="64" height="14" rx="7" class="c-s1f"/></svg></div>
+   <div class="proj-body">
+    <div class="ph-top"><span class="cat" data-i18n="proj.cat.comp">Compiler Construction</span><span class="tag course" data-i18n="proj.course">Coursework</span></div>
+    <h3><a class="proj-link" href="#project-lex" data-project="lex" data-i18n="proj.lex.t">Lexical Analyzer</a></h3>
+    <p data-i18n="proj.lex.p">Lex practical work on recognising numbers and C comments, and counting input lines.</p>
+    <div class="chips"><span>Lex</span><span>Lexical analysis</span></div>
+   </div>
+  </article>
+  <article class="proj">
+   <div class="proj-cover" aria-hidden="true"><svg viewBox="0 0 320 180"><rect x="46" y="62" width="70" height="56" rx="12" class="c-body"/><rect x="204" y="62" width="70" height="56" rx="12" class="c-body"/><path d="M116 78h88" class="c-s1"/><path d="M204 102h-88" class="c-s2"/></svg></div>
+   <div class="proj-body">
+    <div class="ph-top"><span class="cat" data-i18n="proj.cat.os">Operating Systems 2</span><span class="tag course" data-i18n="proj.course">Coursework</span></div>
+    <h3><a class="proj-link" href="#project-ipc" data-project="ipc" data-i18n="proj.ipc.t">Inter-Process Communication</a></h3>
+    <p data-i18n="proj.ipc.p">Practical work on creating processes with fork() and exchanging data through pipes.</p>
+    <div class="chips"><span>C</span><span>Linux / Unix</span><span>fork()</span><span>pipes</span></div>
+   </div>
+  </article>
+  <article class="proj">
+   <div class="proj-cover" aria-hidden="true"><svg viewBox="0 0 320 180"><rect x="52" y="40" width="80" height="62" rx="8" class="c-body"/><rect x="188" y="40" width="80" height="62" rx="8" class="c-body"/><rect x="120" y="122" width="80" height="40" rx="8" class="c-body"/><path d="M52 60h80M188 60h80" class="c-line"/><path d="M132 72h56M160 72v50" class="c-s1"/></svg></div>
+   <div class="proj-body">
+    <div class="ph-top"><span class="cat" data-i18n="proj.cat.se">Software Engineering</span><span class="tag course" data-i18n="proj.course">Coursework</span></div>
+    <h3><a class="proj-link" href="#project-uml" data-project="uml" data-i18n="proj.uml.t">UML System Modeling</a></h3>
+    <p data-i18n="proj.uml.p">Modeling coursework (not an implemented application) on library and online shopping systems.</p>
+    <div class="chips"><span>UML</span></div>
+   </div>
+  </article>
+ </div>
+ <p class="after"><a class="btn" href="https://github.com/faroukbenyekken24-gif" target="_blank" rel="noopener"><svg class="i" style="fill:currentColor;stroke:none" aria-hidden="true"><use href="#i-gh"/></svg><span data-i18n="proj.gh">More on GitHub</span></a></p>
+</div></section>
+
+<!-- ===== Journey (replaces the CV timeline; CV link kept) ===== -->
+<section id="journey" aria-labelledby="journey-h"><div class="wrap jr-wrap">
+ <div class="jr-side">
+  <div class="head"><h2 id="journey-h" data-i18n="jr.h">My developer journey</h2><p class="lead" data-i18n="jr.lead">From the first year of my license to the next things I want to learn.</p></div>
+  <div class="filters" role="group" aria-label="Filter the timeline" data-i18n-attr="aria-label:jr.filter">
+   <button type="button" class="chip" aria-pressed="true" data-f="all" data-i18n="jr.f.all">All</button>
+   <button type="button" class="chip" aria-pressed="false" data-f="uni" data-i18n="jr.f.uni">University</button>
+   <button type="button" class="chip" aria-pressed="false" data-f="learn" data-i18n="jr.f.learn">Learning</button>
+   <button type="button" class="chip" aria-pressed="false" data-f="next" data-i18n="jr.f.next">Next</button>
+  </div>
+  <div class="cv-card" id="cv">
+   <h3 data-i18n="jr.cvh">Full details in my CV</h3>
+   <p data-i18n="jr.cvp">Education, projects and activities. Languages: Arabic (native), French and English.</p>
+   <a class="btn" href="cv.html"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg><span data-i18n="jr.cvb">View My CV</span></a>
+  </div>
+ </div>
+ <ol class="jr" id="jr-list">
+  <li class="jr-item" data-t="uni"><span class="jr-dot"><svg class="i" aria-hidden="true"><use href="#i-cap"/></svg></span><div class="jr-card"><small data-i18n="jr.1.w">2023</small><h3 data-i18n="jr.1.t">Started the License in Computer Science</h3><p data-i18n="jr.1.p">Mohamed Khider University of Biskra. Algorithms, databases, networks, compilation, human-computer interaction and web development.</p></div></li>
+  <li class="jr-item" data-t="uni"><span class="jr-dot"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></span><div class="jr-card"><small data-i18n="jr.2.w">2023 – present</small><h3 data-i18n="jr.2.t">Volunteering at the university</h3><p data-i18n="jr.2.p">Helping with student events and workshops.</p></div></li>
+  <li class="jr-item" data-t="learn"><span class="jr-dot"><svg class="i" aria-hidden="true"><use href="#i-react"/></svg></span><div class="jr-card"><small data-i18n="jr.8.w">Now</small><h3 data-i18n="jr.8.t">Third year, learning React</h3><p data-i18n="jr.8.p">Coursework in web development, databases, interfaces, compilers, operating systems and software engineering, while learning React.</p></div></li>
+  <li class="jr-item" data-t="next"><span class="jr-dot"><svg class="i" aria-hidden="true"><use href="#i-flag"/></svg></span><div class="jr-card"><small data-i18n="jr.10.w">Goal</small><h3 data-i18n="jr.10.t">Finish the license, then software development</h3><p data-i18n="jr.10.p">Finish my license with a solid foundation and continue towards software development.</p></div></li>
+ </ol>
+</div></section>
+
+<!-- ===== Blog ===== -->
+<section id="blog" aria-labelledby="blog-h"><div class="wrap">
+ <div class="head"><h2 id="blog-h" data-i18n="blog.h">Blog</h2><p class="lead" data-i18n="blog.lead">Short notes about what I learn in my courses.</p></div>
+ <div class="blog-grid">
+  <article class="card blog"><h3 data-i18n="blog.1.t">Designing interfaces people understand</h3><p data-i18n="blog.1.p">What I retained from the HCI course: feedback, consistency and preventing user errors.</p><a href="blog.html#hci" lang="en" dir="ltr">Read the article</a></article>
+  <article class="card blog"><h3 data-i18n="blog.2.t">From SQL to a working API</h3><p data-i18n="blog.2.p">The steps to connect a database to a web page: tables, queries and a simple back-end.</p><a href="blog.html#sql" lang="en" dir="ltr">Read the article</a></article>
+  <article class="card blog"><h3 data-i18n="blog.3.t">What travelling taught me about interface design</h3><p data-i18n="blog.3.p">Signs, maps and icons: clear design helps people even when they do not speak the same language.</p><a href="blog.html#travel" lang="en" dir="ltr">Read the article</a></article>
+ </div>
+</div></section>
+
+<!-- ===== Trips (معرض صور الرحلات) ===== -->
+<section id="trips" aria-labelledby="trips-h"><div class="wrap">
+ <div class="head"><h2 id="trips-h" data-i18n="trips.h">Recent trips</h2><p class="lead" data-i18n="trips.lead">Photos from my recent trips: Oran, Tlemcen, Constantine, Algiers, Tamanrasset, Ghardaia and Tunisia.</p></div>
+ <div class="gallery" id="gallery">
+  <figure class="ph"><button type="button" class="ph-btn" aria-haspopup="dialog" aria-label="Open photo" data-i18n-attr="aria-label:trips.open"><img src="images/trip-oran.webp" width="675" height="900" loading="lazy" decoding="async" alt="View over the port and city of Oran from Santa Cruz" data-i18n-attr="alt:trips.oran.d"></button><figcaption><b data-i18n="trips.oran.l">Oran · Algeria</b></figcaption><p hidden data-i18n="trips.oran.d">View over the port and city of Oran from Santa Cruz.</p></figure>
+  <figure class="ph"><button type="button" class="ph-btn" aria-haspopup="dialog" aria-label="Open photo" data-i18n-attr="aria-label:trips.open"><img src="images/trip-tlemcen.webp" width="721" height="900" loading="lazy" decoding="async" alt="Cable car over Tlemcen from the Lalla Setti plateau" data-i18n-attr="alt:trips.tlemcen.d"></button><figcaption><b data-i18n="trips.tlemcen.l">Lalla Setti · Tlemcen</b></figcaption><p hidden data-i18n="trips.tlemcen.d">Cable car over Tlemcen from the Lalla Setti plateau.</p></figure>
+  <figure class="ph"><button type="button" class="ph-btn" aria-haspopup="dialog" aria-label="Open photo" data-i18n-attr="aria-label:trips.open"><img src="images/trip-constantine.jpg" width="720" height="824" loading="lazy" decoding="async" alt="Stone bridge over the gorge in Constantine" data-i18n-attr="alt:trips.constantine.d"></button><figcaption><b data-i18n="trips.constantine.l">Constantine · Algeria</b></figcaption><p hidden data-i18n="trips.constantine.d">Stone bridge over the gorge in Constantine.</p></figure>
+  <figure class="ph"><button type="button" class="ph-btn" aria-haspopup="dialog" aria-label="Open photo" data-i18n-attr="aria-label:trips.open"><img src="images/trip-algiers.webp" width="600" height="900" loading="lazy" decoding="async" alt="Clock tower of the Djamaa el Djdid mosque in Algiers" data-i18n-attr="alt:trips.algiers.d"></button><figcaption><b data-i18n="trips.algiers.l">Algiers · Algeria</b></figcaption><p hidden data-i18n="trips.algiers.d">Clock tower of the Djamaa el Djdid mosque in Algiers.</p></figure>
+  <figure class="ph"><button type="button" class="ph-btn" aria-haspopup="dialog" aria-label="Open photo" data-i18n-attr="aria-label:trips.open"><img src="images/trip-tamanrasset.webp" width="720" height="900" loading="lazy" decoding="async" alt="Tent under the Milky Way in the Tamanrasset desert" data-i18n-attr="alt:trips.tamanrasset.d"></button><figcaption><b data-i18n="trips.tamanrasset.l">Tamanrasset · Algeria</b></figcaption><p hidden data-i18n="trips.tamanrasset.d">Tent under the Milky Way in the Tamanrasset desert.</p></figure>
+  <figure class="ph"><button type="button" class="ph-btn" aria-haspopup="dialog" aria-label="Open photo" data-i18n-attr="aria-label:trips.open"><img src="images/trip-tunisia.webp" width="691" height="900" loading="lazy" decoding="async" alt="Blue and white terraces above the sea at sunset in Tunisia" data-i18n-attr="alt:trips.tunisia.d"></button><figcaption><b data-i18n="trips.tunisia.l">Sidi Bou Said · Tunisia</b></figcaption><p hidden data-i18n="trips.tunisia.d">Blue and white terraces above the sea at sunset in Tunisia.</p></figure>
+  <figure class="ph"><button type="button" class="ph-btn" aria-haspopup="dialog" aria-label="Open photo" data-i18n-attr="aria-label:trips.open"><img src="images/trip-ghardaia.jpg" width="720" height="898" loading="lazy" decoding="async" alt="Aerial view of the rooftops of Ghardaia" data-i18n-attr="alt:trips.ghardaia.d"></button><figcaption><b data-i18n="trips.ghardaia.l">Ghardaia · Algeria</b></figcaption><p hidden data-i18n="trips.ghardaia.d">Aerial view of the rooftops of Ghardaia.</p></figure>
+ </div>
+</div></section>
+
+<!-- ===== Contact (الاتصال) ===== -->
+<section id="contact" aria-labelledby="contact-h"><div class="wrap">
+ <div class="head"><h2 id="contact-h" data-i18n="ct.h">Contact</h2><p class="lead" data-i18n="ct.lead">For a question, a project idea or a collaboration, write to me or find me on social networks.</p></div>
+ <div class="contact">
+  <form id="f" novalidate>
+   <div class="field"><label for="f-n" data-i18n="ct.name">Your name</label><input id="f-n" name="n" autocomplete="name" aria-describedby="err-n" required><p class="err" id="err-n" hidden></p></div>
+   <div class="field"><label for="f-e" data-i18n="ct.email">Your email</label><input id="f-e" name="e" type="email" autocomplete="email" inputmode="email" aria-describedby="err-e" required><p class="err" id="err-e" hidden></p></div>
+   <div class="field"><label for="f-m" data-i18n="ct.msg">Your message</label><textarea id="f-m" name="m" aria-describedby="err-m" required></textarea><p class="err" id="err-m" hidden></p></div>
+   <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+   <div class="form-foot"><button class="btn main" type="submit"><span data-i18n="ct.send">Send message</span><svg class="i dir" aria-hidden="true"><use href="#i-send"/></svg></button><p id="note" role="status"></p></div>
+  </form>
+  <div class="socials">
+   <h3 data-i18n="ct.find">Find me online</h3>
+   <a style="--c:#25d366" href="https://wa.me/213542287236?text=Hello%20Farouk%2C%20I%20visited%20your%20website%20and%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener"><span class="soc-ico"><svg aria-hidden="true"><use href="#i-wa"/></svg></span><span class="soc-txt"><b>WhatsApp</b><small data-i18n="ct.wa">Message me directly</small></span><svg class="i soc-go" aria-hidden="true"><use href="#i-ext"/></svg></a>
+   <a style="--c:#1877f2" href="https://www.facebook.com/farouk.be.90260/" target="_blank" rel="noopener"><span class="soc-ico"><svg aria-hidden="true"><use href="#i-fb"/></svg></span><span class="soc-txt"><b>Facebook</b><small>farouk.be.90260</small></span><svg class="i soc-go" aria-hidden="true"><use href="#i-ext"/></svg></a>
+   <a style="--c:#6e40c9" href="https://github.com/faroukbenyekken24-gif" target="_blank" rel="noopener"><span class="soc-ico"><svg aria-hidden="true"><use href="#i-gh"/></svg></span><span class="soc-txt"><b>GitHub</b><small>faroukbenyekken24-gif</small></span><svg class="i soc-go" aria-hidden="true"><use href="#i-ext"/></svg></a>
+   <a style="--c:#0a66c2" href="https://www.linkedin.com/in/farouk-benyekken-200900298/" target="_blank" rel="noopener"><span class="soc-ico"><svg aria-hidden="true"><use href="#i-in"/></svg></span><span class="soc-txt"><b>LinkedIn</b><small>Farouk Benyekken</small></span><svg class="i soc-go" aria-hidden="true"><use href="#i-ext"/></svg></a><a style="--c:#c13584" href="https://www.instagram.com/faroukbenyekken/" target="_blank" rel="noopener"><span class="soc-ico"><svg aria-hidden="true"><use href="#i-ig"/></svg></span><span class="soc-txt"><b>Instagram</b><small>faroukbenyekken</small></span><svg class="i soc-go" aria-hidden="true"><use href="#i-ext"/></svg></a>
+   <a style="--c:#555555" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=faroukbenyekken24@gmail.com&amp;su=Contact%20from%20your%20website" target="_blank" rel="noopener"><span class="soc-ico"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><span class="soc-txt"><b>Email</b><small data-i18n="ct.mail">Send me an email</small></span><svg class="i soc-go" aria-hidden="true"><use href="#i-ext"/></svg></a>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer>
+ <svg class="foot-logo" width="44" height="44" aria-hidden="true"><use href="#flogo"/></svg>
+ <div class="soc-row center">
+  <a style="--c:#1877f2" href="https://www.facebook.com/farouk.be.90260/" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-fb"/></svg></a>
+  <a style="--c:#6e40c9" href="https://github.com/faroukbenyekken24-gif" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-gh"/></svg></a>
+  <a style="--c:#0a66c2" href="https://www.linkedin.com/in/farouk-benyekken-200900298/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-in"/></svg></a><a style="--c:#c13584" href="https://www.instagram.com/faroukbenyekken/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a>
+  <a style="--c:#25d366" href="https://wa.me/213542287236?text=Hello%20Farouk%2C%20I%20visited%20your%20website%20and%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+  <a style="--c:#555555" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=faroukbenyekken24@gmail.com&amp;su=Contact%20from%20your%20website" target="_blank" rel="noopener" aria-label="Email"><svg aria-hidden="true"><use href="#i-mail"/></svg></a>
+ </div>
+ <p class="foot-links"><button type="button" class="link" data-open="palette"><span dir="ltr"><kbd class="kbd-mod">Ctrl</kbd><kbd>K</kbd></span> <span data-i18n="foot.palette">Command palette</span></button><button type="button" class="link" data-open="terminal"><svg class="i" aria-hidden="true"><use href="#i-term"/></svg><span data-i18n="foot.terminal">Terminal</span></button></p>
+ <p>© 2026 Farouk Ben Yekken · <span data-i18n="foot.txt">Computer Science, Biskra University</span></p>
+</footer>
+
+<!-- ===== Floating controls ===== -->
+<aside class="floats" aria-label="Quick actions" data-i18n-attr="aria-label:ui.quick">
+<button class="to-top" id="to-top" type="button" aria-label="Back to top" data-i18n-attr="aria-label:ui.top"><svg class="ring" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20"/><circle id="ring-p" cx="22" cy="22" r="20" pathLength="100"/></svg><svg class="i" aria-hidden="true"><use href="#i-up"/></svg></button>
+<a class="wa-float" href="https://wa.me/213542287236?text=Hello%20Farouk%2C%20I%20visited%20your%20website%20and%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-i18n-attr="aria-label:ui.wa" title="WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+</aside>
+<div id="bar" aria-hidden="true"></div>
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+
+<!-- ===== Project detail dialog ===== -->
+<dialog id="project-dialog" class="dlg proj-dlg" aria-label="Project details">
+ <div class="dlg-bar"><span class="dlg-kicker" id="pd-cat"></span><button type="button" class="ib" data-close aria-label="Close" data-i18n-attr="aria-label:ui.close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="dlg-scroll" id="pd-body"></div>
+ <div class="pd-nav"><button type="button" class="btn" id="pd-prev"><svg class="i dir-r" aria-hidden="true"><use href="#i-prev"/></svg><span id="pd-prev-t"></span></button><button type="button" class="btn" id="pd-next"><span id="pd-next-t"></span><svg class="i dir-r" aria-hidden="true"><use href="#i-next"/></svg></button></div>
+</dialog>
+
+<!-- Project content templates -->
+<template id="tpl-magic-board">
+ <article data-cat="proj.cat.hci" data-status="done">
+  <h2 data-i18n="proj.m.t">Magic Board</h2>
+  <p class="pd-lead" data-i18n="proj.m.p">A drawing board interface designed for the human-computer interaction practical work (TP 2), focused on a clear and easy-to-use interface.</p>
+  <div class="pd-grid">
+   <section><h3 data-i18n="pd.overview">Overview</h3><p data-i18n="pd.m.o">A practical work for the human-computer interaction course (TP 2). The interface of a drawing board is the main subject: the aim is that a person understands it at first sight.</p></section>
+   <section><h3 data-i18n="pd.tech">Technologies</h3><div class="chips"><span>HCI</span><span>TP 2</span></div></section>
+   <section><h3 data-i18n="pd.challenges">Main challenges</h3><ul><li data-i18n="pd.m.c1">Keeping the interface clear and easy to use.</li><li data-i18n="pd.m.c2">Applying the HCI principles of feedback, consistency and preventing user errors.</li></ul></section>
+   <section><h3 data-i18n="pd.approach">Implementation approach</h3><ul><li data-i18n="pd.m.a1">The interface comes first: clarity matters more than extra features.</li><li data-i18n="pd.m.a2">Design decisions follow the principles taught in the HCI course.</li></ul></section>
+  </div>
+  <div class="pd-shots"></div><div class="pd-links"></div>
+ </article>
+</template>
+<template id="tpl-calculator">
+ <article data-cat="proj.cat.web" data-status="done">
+  <h2 data-i18n="proj.c.t">Scientific Calculator</h2>
+  <p class="pd-lead" data-i18n="proj.c.p">A scientific calculator that runs in the browser, built from scratch to practise DOM events, functions and clean interface design.</p>
+  <div class="pd-grid">
+   <section><h3 data-i18n="pd.overview">Overview</h3><p data-i18n="pd.c.o">A calculator with scientific functions that runs directly in the browser. I built it from scratch to practise the basics of front-end programming.</p></section>
+   <section><h3 data-i18n="pd.tech">Technologies</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></section>
+   <section><h3 data-i18n="pd.challenges">Main challenges</h3><ul><li data-i18n="pd.c.c1">Handling DOM events from the on-screen buttons.</li><li data-i18n="pd.c.c2">Organising the calculations into functions.</li><li data-i18n="pd.c.c3">Keeping the interface clean and readable.</li></ul></section>
+   <section><h3 data-i18n="pd.approach">Implementation approach</h3><ul><li data-i18n="pd.c.a1">Built from scratch with only HTML, CSS and JavaScript.</li><li data-i18n="pd.c.a2">Each operation is a function, connected to the interface through events.</li></ul></section>
+  </div>
+  <div class="pd-shots"></div><div class="pd-links"></div>
+ </article>
+</template>
+<template id="tpl-website">
+ <article data-cat="proj.cat.site" data-status="done">
+  <h2 data-i18n="proj.w.t">Personal Website</h2>
+  <p class="pd-lead" data-i18n="proj.w.p">This website: responsive, with dark and light themes, a separate CV page, a trip gallery and a working contact form.</p>
+  <div class="pd-grid">
+   <section><h3 data-i18n="pd.overview">Overview</h3><p data-i18n="pd.w.o">My personal website: it presents my CV, my projects, short notes and photos from my trips, in English, French and Arabic, with dark and light themes.</p></section>
+   <section><h3 data-i18n="pd.tech">Technologies</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Web3Forms</span></div></section>
+   <section><h3 data-i18n="pd.challenges">Main challenges</h3><ul><li data-i18n="pd.w.c1">One layout that works on phones and on large screens.</li><li data-i18n="pd.w.c2">Readable dark and light themes.</li><li data-i18n="pd.w.c3">Supporting right-to-left Arabic next to English and French.</li><li data-i18n="pd.w.c4">Clear feedback in the contact form.</li></ul></section>
+   <section><h3 data-i18n="pd.approach">Implementation approach</h3><ul><li data-i18n="pd.w.a1">Plain HTML, CSS and JavaScript, with no framework.</li><li data-i18n="pd.w.a2">Translations stored in simple files, written by me, not translated automatically.</li><li data-i18n="pd.w.a3">The contact form sends messages through Web3Forms.</li></ul></section>
+  </div>
+  <div class="pd-shots"></div><div class="pd-links"></div>
+ </article>
+</template>
+<template id="tpl-nfa">
+ <article data-cat="proj.cat.comp" data-status="course">
+  <h2 data-i18n="proj.nfa.t">NFA to DFA Conversion</h2>
+  <p class="pd-lead" data-i18n="proj.nfa.p">Practical work on building an equivalent DFA from an NFA with the subset construction algorithm.</p>
+  <div class="pd-grid">
+   <section><h3 data-i18n="pd.goals">Assignment objectives</h3><ul><li data-i18n="pd.nfa.0">Represent states, symbols, initial and final states, and transitions.</li><li data-i18n="pd.nfa.1">Apply subset construction and display the resulting automaton.</li><li data-i18n="pd.nfa.2">Test whether a word is accepted.</li></ul></section>
+   <section><h3 data-i18n="pd.tech">Technologies</h3><div class="chips"><span>C</span><span>Automata theory</span></div></section>
+  </div>
+  <div class="pd-shots"></div><div class="pd-links"></div>
+ </article>
+</template>
+<template id="tpl-lex">
+ <article data-cat="proj.cat.comp" data-status="course">
+  <h2 data-i18n="proj.lex.t">Lexical Analyzer</h2>
+  <p class="pd-lead" data-i18n="proj.lex.p">Lex practical work on recognising numbers and C comments, and counting input lines.</p>
+  <div class="pd-grid">
+   <section><h3 data-i18n="pd.goals">Assignment objectives</h3><ul><li data-i18n="pd.lex.0">Recognise positive integers in octal, decimal and hexadecimal.</li><li data-i18n="pd.lex.1">Recognise floating-point numbers and C comments.</li><li data-i18n="pd.lex.2">Count input lines and display the total.</li></ul></section>
+   <section><h3 data-i18n="pd.tech">Technologies</h3><div class="chips"><span>Lex</span><span>Lexical analysis</span></div></section>
+  </div>
+  <div class="pd-shots"></div><div class="pd-links"></div>
+ </article>
+</template>
+<template id="tpl-ipc">
+ <article data-cat="proj.cat.os" data-status="course">
+  <h2 data-i18n="proj.ipc.t">Inter-Process Communication</h2>
+  <p class="pd-lead" data-i18n="proj.ipc.p">Practical work on creating processes with fork() and exchanging data through pipes.</p>
+  <div class="pd-grid">
+   <section><h3 data-i18n="pd.goals">Assignment objectives</h3><ul><li data-i18n="pd.ipc.0">Create processes with fork().</li><li data-i18n="pd.ipc.1">Read and write data between processes through pipes.</li><li data-i18n="pd.ipc.2">Make a parent and a child process communicate.</li></ul></section>
+   <section><h3 data-i18n="pd.tech">Technologies</h3><div class="chips"><span>C</span><span>Linux / Unix</span><span>fork()</span><span>pipes</span></div></section>
+  </div>
+  <div class="pd-shots"></div><div class="pd-links"></div>
+ </article>
+</template>
+<template id="tpl-uml">
+ <article data-cat="proj.cat.se" data-status="course">
+  <h2 data-i18n="proj.uml.t">UML System Modeling</h2>
+  <p class="pd-lead" data-i18n="proj.uml.p">Modeling coursework (not an implemented application) on library and online shopping systems.</p>
+  <div class="pd-grid">
+   <section><h3 data-i18n="pd.goals">Assignment objectives</h3><ul><li data-i18n="pd.uml.0">Class and sequence diagrams.</li><li data-i18n="pd.uml.1">Communication and activity diagrams.</li><li data-i18n="pd.uml.2">Exercises: University Library Management and Online Shopping.</li></ul></section>
+   <section><h3 data-i18n="pd.tech">Technologies</h3><div class="chips"><span>UML</span></div></section>
+  </div>
+  <div class="pd-shots"></div><div class="pd-links"></div>
+ </article>
+</template>
+
+<!-- ===== Command palette ===== -->
+<dialog id="palette" class="dlg pal" aria-label="Command palette" data-i18n-attr="aria-label:ui.palette">
+ <div class="pal-search"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg><input id="pal-input" type="text" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list" aria-label="Type a command or search" data-i18n-attr="aria-label:pal.ph;placeholder:pal.ph" placeholder="Type a command or search…" autocomplete="off" spellcheck="false"><kbd>Esc</kbd></div>
+ <ul id="pal-list" role="listbox" aria-label="Commands" data-i18n-attr="aria-label:pal.list"></ul>
+ <p class="pal-empty" id="pal-empty" hidden data-i18n="pal.none">No matching command.</p>
+ <div class="pal-foot" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span data-i18n="pal.nav">navigate</span></span><span><kbd>↵</kbd> <span data-i18n="pal.sel">select</span></span><span><kbd>Esc</kbd> <span data-i18n="pal.close">close</span></span></div>
+</dialog>
+
+<!-- ===== Terminal ===== -->
+<dialog id="terminal" class="dlg term" aria-label="Terminal">
+ <div class="term-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="term-title" dir="ltr">visitor@farouk.dev</span><button type="button" class="ib" data-close aria-label="Close terminal" data-i18n-attr="aria-label:term.close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="term-body" id="term-out" dir="ltr" role="log" aria-live="polite" tabindex="0" aria-label="Terminal output" data-i18n-attr="aria-label:term.out"></div>
+ <form class="term-in" id="term-form" dir="ltr" autocomplete="off"><label for="term-input" class="prompt">$</label><input id="term-input" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Type a command, for example help" data-i18n-attr="aria-label:term.in"></form>
+</dialog>
+
+<!-- ===== Photo viewer ===== -->
+<dialog id="lightbox" class="dlg lb" aria-label="Photo viewer" data-i18n-attr="aria-label:lb.label">
+ <button type="button" class="ib lb-close" data-close aria-label="Close" data-i18n-attr="aria-label:ui.close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
+ <button type="button" class="ib lb-nav prev" id="lb-prev" aria-label="Previous photo" data-i18n-attr="aria-label:lb.prev"><svg class="i dir-r" aria-hidden="true"><use href="#i-prev"/></svg></button>
+ <figure class="lb-fig"><img id="lb-img" alt="" decoding="async"><figcaption><b id="lb-loc"></b><span id="lb-desc"></span></figcaption></figure>
+ <button type="button" class="ib lb-nav next" id="lb-next" aria-label="Next photo" data-i18n-attr="aria-label:lb.next"><svg class="i dir-r" aria-hidden="true"><use href="#i-next"/></svg></button>
+ <p class="lb-count" id="lb-count" aria-live="polite"></p>
+</dialog>
+
+<noscript><p class="noscript">JavaScript is off: the site is still readable, but the theme, language, terminal, command palette and photo viewer need it.</p></noscript>
+<script src="script.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/lang/fr.js" defer></script>
+<script src="js/lang/ar.js" defer></script>
+<script src="js/dialogs.js" defer></script>
+<script src="js/projects.js" defer></script>
+<script src="js/gallery.js" defer></script>
+<script src="js/palette.js" defer></script>
+<script src="js/terminal.js" defer></script>
+<script src="js/journey.js" defer></script>
+</body>
+</html>
